@@ -10,3 +10,5 @@ This is the second section
 
 
 ### Third
+
+![PIC](https://pixabay.com/photos/fantasy-light-mood-sky-beautiful-2861107/)
